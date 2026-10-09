@@ -8,7 +8,9 @@ I'm Paul an aspiring full stack developer currently learning as much JavaScript 
 -HTML & CSS
 -JavaScript / Node.js
 -Git & Github
--(Coming Soon: SQL, Express.js, Typescript)
+-SQL 
+-Express.js 
+-Typescript
 
 ####
 
@@ -19,7 +21,7 @@ I'm Paul an aspiring full stack developer currently learning as much JavaScript 
 -- 🌱 I’m currently learning ...
   1. git terminal commands
   2. Backend server setup
-  3. Soon to be working on SQL
+  3. Digging deeper into SQL, TypeScript, JavaScript
 
 --- 🤔 I’m looking for help with ...
   1. I'll take any advice, feedback, comments you have.  Just want to learn more every day
