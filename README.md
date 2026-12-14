@@ -15,13 +15,14 @@ I'm Paul an aspiring full stack developer currently learning as much JavaScript 
 ####
 
 -🔭 I’m currently working on ...
-1. A UGC landing page
-2. as many backend practice projects as possible (setting up servers, APIs, req, res)
+1. A Day Trading Journal
+2. A Spa website
+3. Testing
 
 -- 🌱 I’m currently learning ...
-  1. git terminal commands
-  2. Backend server setup
-  3. Digging deeper into SQL, TypeScript, JavaScript
+  1. Testing
+  2. Deployment
+  3. Digging deeper into JavaScript, ZodSchema
 
 --- 🤔 I’m looking for help with ...
   1. I'll take any advice, feedback, comments you have.  Just want to learn more every day
